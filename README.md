@@ -6,7 +6,7 @@
 
 ## Individual contributions
 
-- Novruz Ismayilov (Student ID 74201) co-authored the A01 presentation and contributed equally to its preparation.
+- Novruz Ismayilov (Student ID 74201, GitHub [@novruzismylovv-commits](https://github.com/novruzismylovv-commits)) co-authored the A01 presentation and contributed equally to its preparation.
 - Aldiyar Zhalgas (Student ID 73259, GitHub [@vistula-team-project-73259](https://github.com/vistula-team-project-73259)) co-authored the A01 presentation with Novruz, uploaded the shared recording to YouTube and published the slides and diagrams in this repository.
 
 ## Scope and requirements check
