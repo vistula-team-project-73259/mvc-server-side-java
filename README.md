@@ -7,7 +7,7 @@
 ## Individual contributions
 
 - Novruz Ismayilov (Student ID 74201): Contributed equally with Aldiyar Zhalgas to the A01 presentation.
-- Aldiyar Zhalgas (Student ID 73259): Contributed equally with Novruz Ismayilov to the A01 presentation.
+- Aldiyar Zhalgas (Student ID 73259, GitHub [@vistula-team-project-73259](https://github.com/vistula-team-project-73259)) co-authored the A01 presentation with Novruz, uploaded the shared recording to YouTube and published the slides and diagrams in this repository.
 
 ## Scope and requirements check
 
